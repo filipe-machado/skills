@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "scenario_id": "216fcf6c-be78-44f0-9117-15dd80fb5573",
+  "skill_id": "81a233e2-588e-4e8e-ad71-06ba9ac37eda",
+  "sort_order": 1,
+  "tools": {
+    "github_copilot": true
+  }
+}
