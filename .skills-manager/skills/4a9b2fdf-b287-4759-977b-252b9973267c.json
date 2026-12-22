@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a9b2fdf-b287-4759-977b-252b9973267c",
+  "path": "ponytail-audit-2",
+  "path_key": "ponytail-audit-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "dietrichgebert/ponytail/ponytail-audit",
+    "subpath": "skills/ponytail-audit",
+    "branch": null
+  }
+}
