@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "236aee60-2d79-440a-8e89-b2a384e97cb2",
+  "path": "mobile-agent-testers",
+  "path_key": "mobile-agent-testers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "pierridotite/mobile-agent-testers/mobile-agent-testers",
+    "subpath": "skills/mobile-agent-testers",
+    "branch": null
+  }
+}
