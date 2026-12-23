@@ -4,6 +4,8 @@
   "skill_id": "b9e53266-b572-4c37-ac15-c47a151424aa",
   "sort_order": 1,
   "tools": {
-    "github_copilot": true
+    "claude_code": true,
+    "github_copilot": true,
+    "kiro": true
   }
 }
