@@ -5,6 +5,7 @@
   "sort_order": 8,
   "tools": {
     "claude_code": true,
-    "github_copilot": true
+    "github_copilot": true,
+    "kiro": true
   }
 }
