@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e940aa52-184e-4baa-a6cd-4ac53701e5fb",
+  "path": "systematic-debugging",
+  "path_key": "systematic-debugging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "obra/superpowers/systematic-debugging",
+    "subpath": "skills\\systematic-debugging",
+    "branch": null
+  }
+}
