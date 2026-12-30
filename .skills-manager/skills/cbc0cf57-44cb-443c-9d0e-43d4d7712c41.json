@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cbc0cf57-44cb-443c-9d0e-43d4d7712c41",
+  "path": "zod",
+  "path_key": "zod",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "pproenca/dot-skills/zod",
+    "subpath": "skills\\.curated\\zod",
+    "branch": null
+  }
+}
