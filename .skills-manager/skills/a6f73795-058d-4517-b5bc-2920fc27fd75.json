@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6f73795-058d-4517-b5bc-2920fc27fd75",
+  "path": "fastify-best-practices",
+  "path_key": "fastify-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mcollina/skills/fastify-best-practices",
+    "subpath": "skills\\fastify",
+    "branch": null
+  }
+}
